@@ -1,8 +1,8 @@
-# Hola, soy Juan Diego 👋
+# Hola, soy Juan Diego <picture><source media="(prefers-reduced-motion: reduce)" srcset="./stickers/dot-encabezado.png"><img src="./stickers/saludo-encabezado.gif" width="44" height="44" alt="Dot saluda"></picture>
 
 Me gusta combinar electrónica y software para crear dispositivos que pueda usar a diario. Trabajo con ESP32, pantallas táctiles y aplicaciones de escritorio. Disfruto tanto programar lo que pasa por dentro como diseñar lo que se ve y se toca en la pantalla.
 
-## Conoce a Dot 🤖
+## Conoce a Dot <picture><source media="(prefers-reduced-motion: reduce)" srcset="./stickers/dot-encabezado.png"><img src="./stickers/todos-los-gestos.gif" width="42" height="42" alt="Dot recorre sus ocho gestos originales"></picture>
 
 Dot es mi mascota digital. Me sirve para explorar cómo un pequeño robot puede expresar estados de ánimo, reaccionar al tacto y acompañar funciones como el clima, el reloj o los recordatorios. Aquí están sus ocho stickers originales.
 
