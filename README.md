@@ -4,13 +4,13 @@ Me gusta combinar electrónica y software para crear dispositivos que pueda usar
 
 ## Conoce a Dot 🤖
 
-Dot es mi mascota digital. Me sirve para explorar cómo un pequeño robot puede expresar estados de ánimo, reaccionar al tacto y acompañar funciones como el clima, el reloj o los recordatorios. Estas cuatro animaciones son stickers hechos para mi perfil.
+Dot es mi mascota digital. Me sirve para explorar cómo un pequeño robot puede expresar estados de ánimo, reaccionar al tacto y acompañar funciones como el clima, el reloj o los recordatorios. Aquí están sus ocho stickers originales.
 
 <p align="center">
-  <img src="./stickers/dot-saluda.gif" width="144" height="112" alt="Dot levanta el brazo para saludar">
-  <img src="./stickers/dot-curioso.gif" width="144" height="112" alt="Dot mira a su alrededor con curiosidad">
-  <img src="./stickers/dot-baila.gif" width="144" height="112" alt="Dot baila entre notas musicales">
-  <img src="./stickers/dot-duerme.gif" width="144" height="112" alt="Dot cierra los ojos y se queda dormido">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./stickers/Dot-stickers.png">
+    <img src="./stickers/Dot-stickers.gif" width="880" alt="Ocho stickers originales de Dot en pixel art: saludo, guiño, sorpresa, concentración, celebración, risa, cariño y sueño.">
+  </picture>
 </p>
 
 ## Qué construyo
