@@ -1,12 +1,12 @@
 <a name="hola-soy-juan-diego-"></a>
 
-# <picture><source media="(prefers-reduced-motion: reduce)" srcset="./stickers/titulos/hola-juan-diego.png"><img src="./stickers/titulos/hola-juan-diego.gif" alt="Hola, soy Juan Diego" width="235" height="32"></picture> <picture><source media="(prefers-reduced-motion: reduce)" srcset="./stickers/dot-encabezado.png"><img src="./stickers/saludo-encabezado.gif" width="44" height="44" alt="Dot saluda"></picture>
+# <picture><source media="(prefers-reduced-motion: reduce)" srcset="./stickers/titulos/hola-juan-diego-transparente.png"><img src="./stickers/titulos/hola-juan-diego-transparente.gif" alt="Hola, soy Juan Diego" width="322" height="38"></picture> <picture><source media="(prefers-reduced-motion: reduce)" srcset="./stickers/dot-encabezado.png"><img src="./stickers/saludo-encabezado.gif" width="44" height="44" alt="Dot saluda"></picture>
 
 Me gusta combinar electrónica y software para crear dispositivos que pueda usar a diario. Trabajo con ESP32, pantallas táctiles y aplicaciones de escritorio. Disfruto tanto programar lo que pasa por dentro como diseñar lo que se ve y se toca en la pantalla.
 
 <a name="conoce-a-dot-"></a>
 
-## <picture><source media="(prefers-reduced-motion: reduce)" srcset="./stickers/titulos/conoce-a-dot.png"><img src="./stickers/titulos/conoce-a-dot.gif" alt="Conoce a Dot" width="135" height="24"></picture> <picture><source media="(prefers-reduced-motion: reduce)" srcset="./stickers/dot-encabezado.png"><img src="./stickers/todos-los-gestos.gif" width="42" height="42" alt="Dot recorre sus ocho gestos originales"></picture>
+## <picture><source media="(prefers-reduced-motion: reduce)" srcset="./stickers/titulos/conoce-a-dot-transparente.png"><img src="./stickers/titulos/conoce-a-dot-transparente.gif" alt="Conoce a Dot" width="180" height="27"></picture> <picture><source media="(prefers-reduced-motion: reduce)" srcset="./stickers/dot-encabezado.png"><img src="./stickers/todos-los-gestos.gif" width="42" height="42" alt="Dot recorre sus ocho gestos originales"></picture>
 
 Dot es mi mascota digital. Me sirve para explorar cómo un pequeño robot puede expresar estados de ánimo, reaccionar al tacto y acompañar funciones como el clima, el reloj o los recordatorios. Aquí están sus ocho stickers originales.
 
